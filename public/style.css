@@ -1,0 +1,33 @@
+.food-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.food-card:hover {
+  transform: translateY(-10px) scale(1.03); /* move up + zoom */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.food-card img {
+  border-radius: 10px 10px 0 0;
+  object-fit: cover;
+  height: 200px;
+}
+
+.card-body h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-body h5 {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
